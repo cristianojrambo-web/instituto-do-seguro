@@ -5,10 +5,10 @@ name: Check-in diario do Instagram
 # classe de bloqueio ja documentada para Telegram/Pexels/Unsplash em SETUP.md).
 # Substitui a rotina RemoteTrigger "instituto-do-seguro-checkin-diario" (desativada).
 
+# Agenda desligada em 22/12/2026: o único resultado deste check-in era a mensagem no Telegram,
+# que o Cristiano pediu para parar. Continua disponível para rodar à mão (workflow_dispatch).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * 1-6"  # todo dia (seg-sab) a meia-noite UTC
 
 jobs:
   checkin:

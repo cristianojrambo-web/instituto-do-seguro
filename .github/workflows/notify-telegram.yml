@@ -6,9 +6,10 @@ name: Avisar por Telegram apos push
 # funcionou) - esse workflow so' pega o resultado e avisa o usuario, sem depender
 # de rede restrita nenhuma.
 
+# Desligado em 22/12/2026 a pedido do Cristiano: ele não quer mais avisos no Telegram.
+# O acompanhamento semanal do lote passou para a CIA (WhatsApp). Para religar, volte o gatilho "push".
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   notify:
